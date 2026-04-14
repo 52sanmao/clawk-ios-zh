@@ -11,6 +11,7 @@
 		04F144AAB362A6236543697B /* GatewayConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF9B02D88EDF9A8620601CA /* GatewayConnection.swift */; };
 		05611179C1434EA208CEF157 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 641664BF743F7453554BF316 /* ContentView.swift */; };
 		13D989FEDC813BC32D37A770 /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62E583E96D8734B6045457C9 /* SharedViews.swift */; };
+		1577F4B6A2A24F02B8EED501 /* ChineseLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1577F4B5A2A24F02B8EED501 /* ChineseLocalization.swift */; };
 		1692CD406B2399800935424F /* GatewayChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A89B98F7C06E05A590381E2 /* GatewayChatView.swift */; };
 		182D525333F502C00AAF063A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D7EAA8BA576629153DE13 /* HomeView.swift */; };
 		1CDB7EBBF886F63BA1460083 /* GatewayProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA864BCB8E5CB4DC707F8304 /* GatewayProtocol.swift */; };
@@ -35,6 +36,7 @@
 
 /* Begin PBXFileReference section */
 		19D33F8BBD6020A9F8F43C0D /* DashboardAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardAPIClient.swift; sourceTree = "<group>"; };
+		1577F4B5A2A24F02B8EED501 /* ChineseLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChineseLocalization.swift; sourceTree = "<group>"; };
 		1FA8028A0517DF1195BA7854 /* SessionChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionChatView.swift; sourceTree = "<group>"; };
 		227D7EAA8BA576629153DE13 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		29F2E674D7271CB505C361DF /* ChatHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatHistoryStore.swift; sourceTree = "<group>"; };
@@ -71,6 +73,7 @@
 				4F68684194B8B5DC79D73D38 /* ChatDetailView.swift */,
 				29F2E674D7271CB505C361DF /* ChatHistoryStore.swift */,
 				B8E4765E74CC787BC5A5D4C7 /* ChatListView.swift */,
+				1577F4B5A2A24F02B8EED501 /* ChineseLocalization.swift */,
 				7A7C72458B614B76F4F4240A /* ClawkApp.swift */,
 				67B095715EC6D0657B8EF344 /* Config.swift */,
 				641664BF743F7453554BF316 /* ContentView.swift */,
@@ -175,6 +178,7 @@
 				E5B9761377A5DDC85827D781 /* ChatDetailView.swift in Sources */,
 				E987A5A657F8E60CD3D6D53C /* ChatHistoryStore.swift in Sources */,
 				544FE18D516A26C1E3093F9D /* ChatListView.swift in Sources */,
+				1577F4B6A2A24F02B8EED501 /* ChineseLocalization.swift in Sources */,
 				406B8FE4F7E6B617DF8742F4 /* ClawkApp.swift in Sources */,
 				796D01F37B7326029545C9CC /* Config.swift in Sources */,
 				05611179C1434EA208CEF157 /* ContentView.swift in Sources */,

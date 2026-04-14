@@ -7,6 +7,10 @@ struct ClawkApp: App {
     @StateObject private var dashboardAPI = DashboardAPIClient()
     @StateObject private var messageStore = MessageStore()
 
+    init() {
+        ChineseLocalization.install()
+    }
+
     var body: some Scene {
         WindowGroup {
             MainTabView()
